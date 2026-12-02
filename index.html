@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reparación de Carburadores en Tucumán y NOA | Especialistas</title>
-    <meta name="description" content="Especialistas en reparación, limpieza y puesta a punto de carburadores de autos clásicos en Tucumán. Atención a consultas de Catamarca, Santiago del Estero, Salta y Jujuy.">
+    <title>Reparación de Carburadores en Tucumán y NOA | Tucumán Carburadores</title>
+    <meta name="description" content="Especialistas en reparación, limpieza, ajuste y puesta a punto de carburadores de autos en Tucumán. Consultas desde Catamarca, Santiago del Estero, Salta y Jujuy.">
     <link rel="canonical" href="https://tucumancarburadores.com.ar/reparacion-carburadores-tucuman-noa/">
     
     <!-- Open Graph -->
-    <meta property="og:title" content="Reparación de Carburadores en Tucumán y el NOA | Tucumán Carburadores">
-    <meta property="og:description" content="Especialistas en reparación, limpieza y puesta a punto de carburadores de autos clásicos en Tucumán. Atención a consultas de Catamarca, Santiago del Estero, Salta y Jujuy.">
+    <meta property="og:title" content="Reparación de Carburadores en Tucumán y NOA | Tucumán Carburadores">
+    <meta property="og:description" content="Especialistas en reparación, limpieza, ajuste y puesta a punto de carburadores de autos en Tucumán. Consultas desde Catamarca, Santiago del Estero, Salta y Jujuy.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tucumancarburadores.com.ar/reparacion-carburadores-tucuman-noa/">
 
@@ -20,83 +20,146 @@
     <script src="https://unpkg.com/lucide@latest"></script>
     
     <style>
-        /* PARCHE PARA AISLAR ESTILOS EN WORDPRESS/ELEMENTOR */
+        /* ==========================================================================
+           SISTEMA BLINDADO CONTRA CONFLICTOS DE WORDPRESS / ELEMENTOR + ALTO CONTRASTE
+           ========================================================================== */
         .tc-landing-wrapper {
             width: 100vw !important;
             margin-left: calc(50% - 50vw) !important;
             max-width: none !important;
             overflow-x: hidden;
-            background-color: var(--tc-navy-dark);
-            font-family: 'Inter', -apple-system, sans-serif;
-            line-height: 1.6;
-            color: #FFFFFF;
-            --tc-navy-dark: #041524;     /* Azul marino profundo */
-            --tc-navy-mid: #08253E;      /* Azul taller oscuro */
-            --tc-navy-light: #0E3A5E;    /* Azul acento */
-            --tc-yellow: #FFD400;        /* Amarillo vibrante */
-            --tc-yellow-hover: #F2C400;
-            --tc-white: #FFFFFF;
-            --tc-light-bg: #F1F5F9;
-            --tc-border: #194569;
-        }
-
-        .tc-landing-wrapper * { 
-            box-sizing: border-box; 
-        }
-
-        .tc-landing-wrapper h1,
-        .tc-landing-wrapper h2,
-        .tc-landing-wrapper h3,
-        .tc-landing-wrapper h4,
-        .tc-landing-wrapper h5 {
+            background-color: #041524 !important;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+            line-height: 1.65;
             color: #FFFFFF !important;
-            margin: 0;
+            --tc-navy-dark: #041524;
+            --tc-navy-card: #08243D;
+            --tc-navy-border: #1A466D;
+            --tc-yellow: #FFD400;
+            --tc-yellow-hover: #F5C700;
+            --tc-light-bg: #F4F7FA;
         }
 
+        .tc-landing-wrapper * {
+            box-sizing: border-box;
+        }
+
+        /* CONTROL ESTRICTO DE CONTRASTE EN BLOQUES OSCUROS */
+        .tc-landing-wrapper .bg-dark-block {
+            background-color: #041524 !important;
+            color: #FFFFFF !important;
+        }
+        .tc-landing-wrapper .bg-dark-block h1,
+        .tc-landing-wrapper .bg-dark-block h2,
+        .tc-landing-wrapper .bg-dark-block h3,
+        .tc-landing-wrapper .bg-dark-block h4,
+        .tc-landing-wrapper .bg-dark-block .txt-white {
+            color: #FFFFFF !important;
+        }
+        .tc-landing-wrapper .bg-dark-block p,
+        .tc-landing-wrapper .bg-dark-block li,
+        .tc-landing-wrapper .bg-dark-block .txt-muted {
+            color: #E2E8F0 !important;
+        }
+        .tc-landing-wrapper .bg-dark-block .txt-yellow {
+            color: #FFD400 !important;
+        }
+
+        /* CONTROL ESTRICTO DE CONTRASTE EN BLOQUES CLAROS */
+        .tc-landing-wrapper .bg-light-block {
+            background-color: #F4F7FA !important;
+            color: #041524 !important;
+            border-top: 4px solid #FFD400;
+            border-bottom: 4px solid #FFD400;
+        }
+        .tc-landing-wrapper .bg-light-block h1,
+        .tc-landing-wrapper .bg-light-block h2,
+        .tc-landing-wrapper .bg-light-block h3,
+        .tc-landing-wrapper .bg-light-block h4,
+        .tc-landing-wrapper .bg-light-block .txt-dark {
+            color: #041524 !important;
+        }
+        .tc-landing-wrapper .bg-light-block p,
+        .tc-landing-wrapper .bg-light-block li,
+        .tc-landing-wrapper .bg-light-block .txt-body-dark {
+            color: #1E293B !important;
+        }
+
+        /* TARJETAS OSCURAS DENTRO DE BLOQUES CLAROS (ALTO CONTRASTE GARANTIZADO) */
+        .tc-landing-wrapper .callout-dark-box {
+            background-color: #041524 !important;
+            border: 2px solid #FFD400 !important;
+            border-radius: 18px;
+            padding: 24px 28px;
+            box-shadow: 0 12px 30px rgba(4, 21, 36, 0.18);
+        }
+        .tc-landing-wrapper .callout-dark-box .callout-title {
+            color: #FFD400 !important;
+            font-weight: 900 !important;
+        }
+        .tc-landing-wrapper .callout-dark-box .callout-sub {
+            color: #FFFFFF !important;
+            font-weight: 600 !important;
+        }
+
+        /* PASTILLAS Y GRADIENTES */
         .tc-landing-wrapper .text-yellow-gradient {
-            background: linear-gradient(135deg, #FFD400 0%, #FFE866 100%);
+            background: linear-gradient(135deg, #FFD400 0%, #FFE97D 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
-            color: transparent !important;
+            color: #FFD400 !important;
         }
 
         .tc-landing-wrapper .pill-yellow {
             display: inline-block;
-            background: var(--tc-yellow);
-            color: var(--tc-navy-dark) !important;
-            font-weight: 900;
+            background-color: #FFD400 !important;
+            color: #041524 !important;
+            font-weight: 900 !important;
             padding: 4px 16px;
             border-radius: 9999px;
             text-transform: uppercase;
-            letter-spacing: 0.03em;
+            letter-spacing: 0.02em;
         }
-        
-        /* Buttons */
+
+        /* BOTONES */
         .tc-landing-wrapper .btn-base {
-            display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-            padding: 15px 28px; font-size: 14px; font-weight: 900; text-decoration: none;
-            border-radius: 9999px; cursor: pointer; transition: all 0.25s ease; border: none;
-            text-transform: uppercase; letter-spacing: 0.04em;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 28px;
+            font-size: 14px;
+            font-weight: 900 !important;
+            text-decoration: none !important;
+            border-radius: 9999px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            border: none;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
         }
-        
+
         .tc-landing-wrapper .btn-whatsapp {
-            background: var(--tc-yellow);
-            color: var(--tc-navy-dark) !important;
-            box-shadow: 0 8px 24px rgba(255, 212, 0, 0.25);
+            background-color: #FFD400 !important;
+            color: #041524 !important;
+            box-shadow: 0 8px 24px rgba(255, 212, 0, 0.28);
         }
         .tc-landing-wrapper .btn-whatsapp:hover {
-            background: var(--tc-yellow-hover);
+            background-color: #F5C700 !important;
+            color: #041524 !important;
             transform: translateY(-2px);
-            box-shadow: 0 12px 28px rgba(255, 212, 0, 0.38);
+            box-shadow: 0 12px 28px rgba(255, 212, 0, 0.42);
         }
-        
-        /* Navbar */
+
+        /* NAVBAR */
         .tc-landing-wrapper .navbar {
-            position: relative; width: 100%; padding: 16px 0;
-            background: var(--tc-navy-dark);
-            border-bottom: 2px solid var(--tc-border);
-            z-index: 10;
+            position: relative;
+            width: 100%;
+            padding: 16px 0;
+            background-color: #041524 !important;
+            border-bottom: 2px solid #1A466D;
+            z-index: 20;
         }
 
         .tc-landing-wrapper .phone-box {
@@ -104,27 +167,27 @@
             align-items: center;
             justify-content: center;
             gap: 8px;
-            padding: 10px 16px;
-            border: 1.5px solid var(--tc-yellow);
+            padding: 10px 18px;
+            border: 2px solid #FFD400;
             border-radius: 9999px;
-            color: var(--tc-yellow);
-            text-decoration: none;
+            color: #FFD400 !important;
+            text-decoration: none !important;
             font-weight: 800;
             font-size: 14px;
             transition: all 0.25s ease;
-            background: rgba(255, 212, 0, 0.08);
+            background-color: rgba(255, 212, 0, 0.08);
             white-space: nowrap;
         }
         .tc-landing-wrapper .phone-box:hover {
-            background: rgba(255, 212, 0, 0.18);
+            background-color: rgba(255, 212, 0, 0.2);
             transform: translateY(-2px);
         }
 
         .tc-landing-wrapper .nav-link {
-            color: #E2E8F0;
+            color: #F1F5F9 !important;
             font-size: 12px;
             font-weight: 700;
-            text-decoration: none;
+            text-decoration: none !important;
             text-transform: uppercase;
             letter-spacing: 0.05em;
             transition: color 0.25s ease;
@@ -133,105 +196,119 @@
             .tc-landing-wrapper .nav-link { font-size: 13px; }
         }
         .tc-landing-wrapper .nav-link:hover {
-            color: var(--tc-yellow);
+            color: #FFD400 !important;
         }
-        
-        /* Badge */
-        .tc-landing-wrapper .badge {
-            display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px;
-            font-size: 12px; font-weight: 800; border-radius: 9999px;
-            letter-spacing: 0.05em; text-transform: uppercase;
+
+        /* BADGES */
+        .tc-landing-wrapper .badge-yellow-darkbg {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 16px;
+            font-size: 12px;
+            font-weight: 800;
+            border-radius: 9999px;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            background-color: rgba(255, 212, 0, 0.15) !important;
+            color: #FFD400 !important;
+            border: 1px solid rgba(255, 212, 0, 0.5);
         }
-        .tc-landing-wrapper .badge-yellow {
-            background: rgba(255, 212, 0, 0.14);
-            color: var(--tc-yellow) !important;
-            border: 1px solid rgba(255, 212, 0, 0.45);
+
+        .tc-landing-wrapper .badge-navy-lightbg {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 16px;
+            font-size: 12px;
+            font-weight: 800;
+            border-radius: 9999px;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            background-color: #041524 !important;
+            color: #FFD400 !important;
+            border: 1px solid #041524;
         }
-        
-        /* Hero Section */
-        .tc-landing-wrapper .hero { 
-            background: radial-gradient(circle at 80% 20%, #0d3557 0%, #041524 65%);
-            display: flex; 
-            align-items: center; 
-            padding: 44px 0 64px 0;
-            position: relative;
+
+        /* HERO */
+        .tc-landing-wrapper .hero {
+            background: radial-gradient(circle at 82% 22%, #0D385C 0%, #041524 68%) !important;
+            padding: 48px 0 72px 0;
         }
-        
-        .tc-landing-wrapper .display-text { letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 20px; }
-        
-        /* Sections */
-        .tc-landing-wrapper .section-padding { padding: 64px 20px; }
+        @media (min-width: 768px) {
+            .tc-landing-wrapper .hero { padding: 68px 0 88px 0; }
+        }
+
+        /* SECCIONES */
+        .tc-landing-wrapper .section-padding {
+            padding: 68px 20px;
+        }
         @media (min-width: 768px) {
             .tc-landing-wrapper .section-padding { padding: 92px 24px; }
-            .tc-landing-wrapper .hero { padding: 64px 0 84px 0; }
         }
 
-        .tc-landing-wrapper .section-dark { background: var(--tc-navy-dark); color: #FFFFFF; }
-        .tc-landing-wrapper .section-light {
-            background: var(--tc-light-bg);
-            color: var(--tc-navy-dark);
-            border-top: 3px solid var(--tc-yellow);
-            border-bottom: 3px solid var(--tc-yellow);
+        /* TARJETAS DE SERVICIOS */
+        .tc-landing-wrapper .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+            gap: 24px;
         }
-        .tc-landing-wrapper .section-light h1,
-        .tc-landing-wrapper .section-light h2,
-        .tc-landing-wrapper .section-light h3,
-        .tc-landing-wrapper .section-light h4,
-        .tc-landing-wrapper .section-light h5 {
-            color: var(--tc-navy-dark) !important;
-        }
-        .tc-landing-wrapper .section-light p,
-        .tc-landing-wrapper .section-light li {
-            color: #1E293B !important;
-        }
-        
-        .tc-landing-wrapper .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); gap: 24px; }
-        
+
         .tc-landing-wrapper .service-card {
-            background: linear-gradient(155deg, #08253E 0%, #041524 100%); 
-            border: 1.5px solid var(--tc-border); 
-            border-radius: 18px; 
+            background: linear-gradient(160deg, #08243D 0%, #041524 100%) !important;
+            border: 1.5px solid #1A466D;
+            border-radius: 18px;
             padding: 32px 24px;
-            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45); 
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
             transition: all 0.25s ease;
-            display: flex; flex-direction: column; align-items: flex-start; text-align: left;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-align: left;
         }
-        .tc-landing-wrapper .service-card:hover { 
-            transform: translateY(-4px); 
-            border-color: var(--tc-yellow); 
-            box-shadow: 0 14px 30px rgba(255, 212, 0, 0.12); 
+        .tc-landing-wrapper .service-card:hover {
+            transform: translateY(-4px);
+            border-color: #FFD400;
+            box-shadow: 0 14px 30px rgba(255, 212, 0, 0.14);
         }
-        
-        .tc-landing-wrapper .service-icon {
-            width: 56px; height: 56px; 
-            background: var(--tc-yellow); 
-            border-radius: 14px;
-            display: flex; align-items: center; justify-content: center; 
-            color: var(--tc-navy-dark);
-            margin-bottom: 18px;
-            font-weight: 900;
-        }
-        .tc-landing-wrapper .service-icon svg { width: 28px; height: 28px; stroke-width: 2.5; }
 
+        .tc-landing-wrapper .service-icon {
+            width: 56px;
+            height: 56px;
+            background-color: #FFD400 !important;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #041524 !important;
+            margin-bottom: 18px;
+        }
+        .tc-landing-wrapper .service-icon svg {
+            width: 28px;
+            height: 28px;
+            stroke-width: 2.5;
+        }
+
+        /* CONTENEDOR DE MAPA E IMÁGENES */
         .tc-landing-wrapper .map-container {
             width: 100%;
-            height: 350px;
-            border-radius: 16px;
-            border: 2px solid var(--tc-border);
+            height: 360px;
+            border-radius: 18px;
+            border: 2px solid #041524;
             overflow: hidden;
+            box-shadow: 0 12px 28px rgba(4, 21, 36, 0.15);
         }
         @media (min-width: 768px) {
-            .tc-landing-wrapper .map-container { height: 400px; }
+            .tc-landing-wrapper .map-container { height: 420px; }
         }
 
-        .tc-landing-wrapper .hero-img { 
-            width: 100%; 
-            border: 2px solid var(--tc-border); 
-            box-shadow: 0 0 45px rgba(255, 212, 0, 0.12); 
-            border-radius: 1.25rem; 
-            aspect-ratio: 16/10; 
-            object-fit: cover; 
-            background-color: #08253E; 
+        .tc-landing-wrapper .photo-frame {
+            width: 100%;
+            border-radius: 1.25rem;
+            border: 2px solid #1A466D;
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.5);
+            object-fit: cover;
+            background-color: #08243D;
         }
     </style>
 
@@ -263,7 +340,7 @@
         },
         {
           "@type": "Service",
-          "serviceType": "Reparación, limpieza, calibración y restauración de carburadores de autos clásicos",
+          "serviceType": "Reparación, limpieza, ajuste, calibración y puesta a punto de carburadores de autos",
           "provider": {
             "@type": "AutomotiveBusiness",
             "name": "Tucumán Carburadores"
@@ -281,11 +358,12 @@
 
 <div class="tc-landing-wrapper">
 
-    <!-- NAVBAR CON LOGO DE TUCUMÁN CARBURADORES -->
+    <!-- NAVBAR -->
     <nav class="navbar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col lg:flex-row items-center justify-between gap-4 lg:gap-6">
             
-            <a href="#inicio" class="shrink-0 flex items-center gap-3 sm:gap-4 text-decoration-none">
+            <!-- LOGO OFICIAL -->
+            <a href="#inicio" class="shrink-0 flex items-center gap-3 sm:gap-4" style="text-decoration: none !important;">
                 <div class="relative w-14 h-14 flex items-center justify-center shrink-0">
                     <svg viewBox="0 0 100 100" class="w-14 h-14" aria-hidden="true">
                         <path d="M 16 32 A 42 42 0 0 1 84 32 A 42 42 0 0 0 16 32 Z" fill="#FFD400"/>
@@ -305,19 +383,19 @@
                 </div>
 
                 <div class="border-l border-[#2a5c85] pl-3 sm:pl-4">
-                    <span class="block text-xl sm:text-2xl font-black italic tracking-tight text-white leading-none">TUCUMÁN</span>
-                    <span class="inline-block bg-[#FFD400] text-[#041524] font-black italic text-xs sm:text-sm px-2.5 py-0.5 rounded-full mt-1 leading-tight">CARBURADORES</span>
-                    <span class="block text-[10px] sm:text-[11px] font-semibold text-gray-200 mt-1 leading-tight">Reparación de Carburadores de Autos</span>
+                    <span class="block text-xl sm:text-2xl font-black italic tracking-tight leading-none" style="color: #FFFFFF !important;">TUCUMÁN</span>
+                    <span class="inline-block font-black italic text-xs sm:text-sm px-2.5 py-0.5 rounded-full mt-1 leading-tight" style="background-color: #FFD400 !important; color: #041524 !important;">CARBURADORES</span>
+                    <span class="block text-[10px] sm:text-[11px] font-semibold mt-1 leading-tight" style="color: #E2E8F0 !important;">Reparación de Carburadores de Autos</span>
                 </div>
             </a>
             
             <div class="w-full lg:w-auto flex flex-col lg:flex-row items-center justify-center lg:justify-end gap-4 lg:gap-6">
                 
-                <div class="hidden lg:flex items-center gap-4 xl:gap-6 pr-2 lg:pr-6 lg:border-r border-[#194569]">
+                <div class="hidden lg:flex items-center gap-4 xl:gap-6 pr-2 lg:pr-6 lg:border-r border-[#1A466D]">
                     <a href="#inicio" class="nav-link">Inicio</a>
                     <a href="#servicios" class="nav-link">Servicios</a>
                     <a href="#sintomas" class="nav-link">Síntomas</a>
-                    <a href="#modelos" class="nav-link">Clásicos</a>
+                    <a href="#modelos" class="nav-link">Modelos</a>
                     <a href="#cobertura-noa" class="nav-link">NOA</a>
                 </div>
 
@@ -335,121 +413,155 @@
         </div>
         
         <!-- Menú móvil -->
-        <div class="flex lg:hidden items-center justify-center flex-wrap gap-4 mt-4 pt-3 border-t border-[#194569]/60 px-4">
+        <div class="flex lg:hidden items-center justify-center flex-wrap gap-4 mt-4 pt-3 border-t border-[#1A466D]/60 px-4">
             <a href="#inicio" class="nav-link">Inicio</a>
             <a href="#servicios" class="nav-link">Servicios</a>
             <a href="#sintomas" class="nav-link">Síntomas</a>
-            <a href="#modelos" class="nav-link">Clásicos</a>
+            <a href="#modelos" class="nav-link">Modelos</a>
             <a href="#cobertura-noa" class="nav-link">NOA</a>
         </div>
     </nav>
 
-    <!-- 1. HERO -->
-    <section class="hero" id="inicio">
+    <!-- 1. HERO (CON FOTO 1 DE GOOGLE DRIVE) -->
+    <section class="hero bg-dark-block" id="inicio">
         <div class="max-w-7xl mx-auto px-6 w-full grid lg:grid-cols-2 gap-12 lg:gap-14 items-center">
             <div>
-                <span class="badge badge-yellow mb-5">
+                <span class="badge-yellow-darkbg mb-5">
                     <i data-lucide="wrench" class="w-4 h-4"></i> Reparación de Carburadores en Tucumán y el NOA
                 </span>
                 
-                <h1 class="text-3xl sm:text-4xl md:text-5xl font-black display-text text-white leading-tight mb-5">
-                    Especialistas en reparación de carburadores de autos <span class="text-yellow-gradient">clásicos y antiguos</span>
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-black leading-tight mb-5" style="color: #FFFFFF !important;">
+                    Especialistas en reparación de carburadores de <span class="text-yellow-gradient">autos</span>
                 </h1>
                 
-                <p class="text-lg sm:text-xl font-bold text-[#FFD400] mb-4">
-                    ¿Tu auto clásico consume demasiado, regula mal, pierde potencia o tiene dificultades para arrancar?
+                <p class="text-lg sm:text-xl font-extrabold mb-4" style="color: #FFD400 !important;">
+                    ¿Tu auto consume demasiado, regula mal, pierde potencia o tiene dificultades para arrancar?
                 </p>
 
-                <p class="text-base text-gray-100 leading-relaxed mb-4">
-                    En Tucumán Carburadores nos especializamos en la reparación, restauración y puesta a punto de carburadores de autos. Trabajamos con experiencia, precisión y dedicación para recuperar el funcionamiento de estos componentes fundamentales del motor.
+                <p class="text-base leading-relaxed mb-4" style="color: #F1F5F9 !important;">
+                    En Tucumán Carburadores nos especializamos en la reparación de carburadores de autos. Contamos con experiencia, trayectoria y dedicación para ofrecer un trabajo de calidad en cada reparación.
                 </p>
 
-                <p class="text-sm sm:text-base text-gray-300 leading-relaxed mb-4">
-                    Nos enfocamos especialmente en vehículos clásicos y modelos tradicionales, aquellos que siguen formando parte de la historia y el patrimonio automotor argentino.
+                <p class="text-sm sm:text-base leading-relaxed mb-4" style="color: #E2E8F0 !important;">
+                    Trabajamos sobre carburadores de distintos modelos y marcas, realizando tareas de reparación, limpieza, ajuste, calibración y puesta a punto.
                 </p>
 
-                <p class="text-sm sm:text-base text-gray-300 leading-relaxed mb-6">
-                    Cada carburador requiere conocimiento técnico, atención al detalle y un trabajo cuidadoso. Por eso, ofrecemos un servicio especializado para quienes buscan una solución de calidad y un taller con trayectoria.
+                <p class="text-sm sm:text-base leading-relaxed mb-6" style="color: #E2E8F0 !important;">
+                    Sabemos que encontrar un especialista en carburación no siempre es fácil. Por eso, mantenemos vigente un oficio cada vez menos frecuente, brindando una alternativa para propietarios de autos y talleres mecánicos que necesitan un servicio especializado.
                 </p>
 
-                <div class="bg-[#08253E] border-2 border-[#194569] rounded-2xl p-5 mb-6">
-                    <p class="text-white font-extrabold text-base mb-1">¿Necesitás reparar el carburador de tu auto?</p>
-                    <p class="text-gray-200 text-sm mb-4">Contactanos y consultanos por tu modelo.</p>
+                <div class="rounded-2xl p-6 mb-4" style="background-color: #08243D !important; border: 2px solid #FFD400 !important;">
+                    <p class="font-black text-lg mb-1" style="color: #FFFFFF !important;">¿Necesitás reparar el carburador de tu auto?</p>
+                    <p class="text-sm mb-4" style="color: #E2E8F0 !important;">Contactanos y consultanos por tu modelo.</p>
                     <a href="https://wa.me/5493815524986?text=Hola%20Tucumán%20Carburadores,%20necesito%20consultar%20por%20la%20reparación%20del%20carburador%20de%20mi%20auto." target="_blank" rel="noopener noreferrer" class="btn-base btn-whatsapp w-full sm:w-auto text-sm">
                         <i data-lucide="message-circle" class="w-5 h-5"></i> CONSULTAR POR WHATSAPP
                     </a>
                 </div>
             </div>
 
-            <div class="relative mt-6 lg:mt-0">
-                <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1000&q=80" class="hero-img" alt="Especialistas en reparación de carburadores de autos clásicos y antiguos en Tucumán">
-                <div class="absolute -bottom-4 -left-4 sm:-bottom-6 sm:-left-6 bg-[#FFD400] text-[#041524] p-4 sm:p-5 -rotate-1 shadow-2xl text-center rounded-2xl border-2 border-[#041524]">
-                    <p class="text-xl sm:text-2xl font-black uppercase leading-none" style="margin: 0 !important;">SANTA FÉ 1471</p>
-                    <p class="text-[11px] sm:text-xs uppercase font-extrabold tracking-wider mt-1 text-[#041524]" style="margin: 0 !important;">SAN MIGUEL DE TUCUMÁN</p>
+            <!-- FOTO 1 -->
+            <div class="relative mt-4 lg:mt-0">
+                <img 
+                    src="https://lh3.googleusercontent.com/d/1KltlnPUniCmpFldP275ZP9pkb4NZB0bD" 
+                    onerror="this.src='https://drive.google.com/thumbnail?id=1KltlnPUniCmpFldP275ZP9pkb4NZB0bD&sz=w1200'"
+                    class="photo-frame aspect-[4/3] sm:aspect-square object-cover" 
+                    alt="Especialistas en reparación de carburadores de autos - Tucumán Carburadores">
+                <div class="absolute -bottom-4 -left-3 sm:-bottom-6 sm:-left-6 p-4 sm:p-5 -rotate-1 shadow-2xl text-center rounded-2xl" style="background-color: #FFD400 !important; border: 2px solid #041524 !important;">
+                    <p class="text-lg sm:text-xl font-black uppercase leading-none" style="color: #041524 !important; margin: 0 !important;">SANTA FÉ 1471</p>
+                    <p class="text-[11px] sm:text-xs uppercase font-extrabold tracking-wider mt-1" style="color: #041524 !important; margin: 0 !important;">SAN MIGUEL DE TUCUMÁN</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 2. UN OFICIO ESPECIALIZADO -->
-    <section class="section-padding section-light">
-        <div class="max-w-4xl mx-auto px-6 text-center">
-            <span class="badge badge-yellow mb-4" style="background: #041524; color: #FFD400 !important; border-color: #041524;">Tradición y técnica</span>
-            <h2 class="text-2xl sm:text-3xl md:text-4xl font-black mb-6">Un oficio especializado que cada vez menos talleres realizan</h2>
-            <p class="text-base sm:text-lg leading-relaxed mb-5">
-                Los carburadores siguen siendo fundamentales en muchos autos clásicos y antiguos. Sin embargo, encontrar un especialista que conozca estos sistemas y pueda trabajar sobre ellos no siempre es sencillo.
-            </p>
-            <p class="text-base leading-relaxed mb-5">
-                En Tucumán Carburadores mantenemos vigente este oficio, ofreciendo atención especializada para quienes desean conservar, reparar o recuperar el funcionamiento de su vehículo.
-            </p>
-            <p class="text-base leading-relaxed mb-6">
-                Nuestro compromiso es brindar un trabajo de calidad, con experiencia y dedicación en cada reparación.
-            </p>
-            <div class="bg-[#041524] p-6 border-2 border-[#FFD400] rounded-2xl text-center max-w-2xl mx-auto shadow-lg">
-                <p class="text-lg sm:text-xl font-extrabold text-[#FFD400]" style="margin: 0 !important;">Porque los autos de antes tienen algo especial. Y su reparación también.</p>
+    <!-- 2. UN SERVICIO ESPECIALIZADO (CON FOTO 2 DE GOOGLE DRIVE + CONTRASTE CORREGIDO) -->
+    <section class="section-padding bg-light-block">
+        <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="badge-navy-lightbg mb-4">Oficio y trayectoria</span>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-black mb-5 txt-dark">Un servicio especializado que cada vez menos talleres realizan</h2>
+                <p class="text-base sm:text-lg leading-relaxed mb-4 txt-body-dark">
+                    Los sistemas de carburación requieren conocimientos específicos y experiencia para identificar sus fallas y realizar una reparación adecuada.
+                </p>
+                <p class="text-base leading-relaxed mb-4 txt-body-dark">
+                    En Tucumán Carburadores nos dedicamos a este trabajo con atención al detalle, compromiso y trayectoria.
+                </p>
+                <p class="text-base leading-relaxed mb-6 txt-body-dark">
+                    Nuestro objetivo es ayudarte a recuperar el correcto funcionamiento de tu vehículo, trabajando sobre uno de los componentes fundamentales del motor.
+                </p>
+
+                <!-- CUADRO DE ALTO CONTRASTE BLINDADO -->
+                <div class="callout-dark-box text-center">
+                    <p class="callout-title text-lg sm:text-xl leading-snug" style="color: #FFD400 !important; margin: 0 !important;">
+                        Porque cuando se trata de carburadores,
+                    </p>
+                    <p class="callout-sub text-base sm:text-lg mt-1" style="color: #FFFFFF !important; margin: 4px 0 0 0 !important;">
+                        la experiencia y la especialización hacen la diferencia.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FOTO 2 -->
+            <div class="relative">
+                <img 
+                    src="https://lh3.googleusercontent.com/d/1G-scLuzPKFQCHO3qGiBsje8tUCwZbr1G" 
+                    onerror="this.src='https://drive.google.com/thumbnail?id=1G-scLuzPKFQCHO3qGiBsje8tUCwZbr1G&sz=w1200'"
+                    class="w-full rounded-2xl shadow-2xl object-cover aspect-[4/3] sm:aspect-square" 
+                    style="border: 3px solid #041524 !important; background-color: #08243D;"
+                    alt="Trabajo especializado en carburadores de autos en Tucumán">
             </div>
         </div>
     </section>
 
     <!-- 3. SERVICIOS DE REPARACIÓN DE CARBURADORES -->
-    <section class="section-padding section-dark" id="servicios">
+    <section class="section-padding bg-dark-block" id="servicios">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center max-w-3xl mx-auto mb-14">
-                <span class="badge badge-yellow mb-4">Soluciones técnicas</span>
-                <h2 class="text-3xl md:text-5xl font-black text-white mb-5">Servicios de <span class="pill-yellow text-2xl md:text-4xl">reparación de carburadores</span></h2>
-                <p class="text-gray-200 text-base">Realizamos trabajos especializados para recuperar el correcto funcionamiento del sistema de carburación de tu vehículo.</p>
+                <span class="badge-yellow-darkbg mb-4">Soluciones técnicas</span>
+                <h2 class="text-3xl md:text-5xl font-black mb-5 txt-white">Servicios de <span class="pill-yellow text-2xl md:text-4xl">reparación de carburadores</span></h2>
+                <p class="text-base txt-muted">Realizamos trabajos especializados para solucionar problemas de funcionamiento y mantener el sistema de carburación en condiciones.</p>
             </div>
 
             <div class="services-grid mb-12">
                 <div class="service-card">
                     <div class="service-icon"><i data-lucide="wrench"></i></div>
-                    <h3 class="text-xl font-bold text-white mb-3">Reparación de carburadores</h3>
-                    <p class="text-gray-200 text-sm">Revisión y reparación de carburadores con problemas de funcionamiento, desgaste o deterioro de sus componentes.</p>
+                    <h3 class="text-xl font-extrabold mb-3 txt-white">Reparación de carburadores</h3>
+                    <p class="text-sm txt-muted">Revisión y reparación de carburadores que presentan fallas, desgaste o problemas en sus componentes.</p>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon"><i data-lucide="sparkles"></i></div>
-                    <h3 class="text-xl font-bold text-white mb-3">Limpieza de carburadores</h3>
-                    <p class="text-gray-200 text-sm">Limpieza de circuitos y componentes para eliminar suciedad y depósitos que pueden afectar el funcionamiento.</p>
+                    <h3 class="text-xl font-extrabold mb-3 txt-white">Limpieza de carburadores</h3>
+                    <p class="text-sm txt-muted">Limpieza de circuitos y componentes para eliminar suciedad y depósitos que pueden afectar el funcionamiento.</p>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon"><i data-lucide="sliders-horizontal"></i></div>
-                    <h3 class="text-xl font-bold text-white mb-3">Ajuste y calibración</h3>
-                    <p class="text-gray-200 text-sm">Regulación y puesta a punto del carburador, buscando un funcionamiento adecuado según las características del sistema.</p>
+                    <h3 class="text-xl font-extrabold mb-3 txt-white">Ajuste y calibración</h3>
+                    <p class="text-sm txt-muted">Regulación del carburador para lograr un funcionamiento adecuado según las características del sistema.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="gauge"></i></div>
+                    <h3 class="text-xl font-extrabold mb-3 txt-white">Puesta a punto</h3>
+                    <p class="text-sm txt-muted">Trabajo de revisión y ajuste orientado a mejorar el funcionamiento general del sistema de carburación.</p>
                 </div>
 
                 <div class="service-card">
                     <div class="service-icon"><i data-lucide="history"></i></div>
-                    <h3 class="text-xl font-bold text-white mb-3">Restauración de carburadores</h3>
-                    <p class="text-gray-200 text-sm">Trabajos orientados a recuperar carburadores de vehículos clásicos y antiguos, cuidando sus componentes y características originales cuando corresponde.</p>
+                    <h3 class="text-xl font-extrabold mb-3 txt-white">Restauración de carburadores</h3>
+                    <p class="text-sm txt-muted">Recuperación de carburadores deteriorados, cuidando sus componentes y características cuando corresponde.</p>
                 </div>
+            </div>
 
-                <div class="service-card">
-                    <div class="service-icon"><i data-lucide="search-check"></i></div>
-                    <h3 class="text-xl font-bold text-white mb-3">Diagnóstico y revisión</h3>
-                    <p class="text-gray-200 text-sm">Evaluación de problemas relacionados con la carburación, como fallas de regulación, consumo elevado, tironeos o dificultades de arranque.</p>
-                </div>
+            <!-- BANNER HORIZONTAL PANORÁMICO (FOTO TIPO BANNER) -->
+            <div class="mb-12">
+                <img 
+                    src="https://lh3.googleusercontent.com/d/1jezWZaOUBbNUrhT7S0dfiqZp2lEQn21S" 
+                    onerror="this.src='https://drive.google.com/thumbnail?id=1jezWZaOUBbNUrhT7S0dfiqZp2lEQn21S&sz=w1600'"
+                    class="w-full rounded-2xl shadow-2xl object-cover" 
+                    style="border: 2px solid #FFD400 !important;"
+                    alt="Tucumán Carburadores - Reparación y Servicio, Puesta a Punto, Mejor Rendimiento">
             </div>
 
             <div class="text-center">
@@ -460,154 +572,174 @@
         </div>
     </section>
 
-    <!-- 4. ¿QUÉ PROBLEMAS PUEDE TENER TU CARBURADOR? -->
-    <section class="section-padding section-light" id="sintomas">
+    <!-- 4. ¿TU AUTO PRESENTA ALGUNO DE ESTOS PROBLEMAS? -->
+    <section class="section-padding bg-light-block" id="sintomas">
         <div class="max-w-6xl mx-auto px-6">
             <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="badge badge-yellow mb-4" style="background: #041524; color: #FFD400 !important; border-color: #041524;">Fallas frecuentes</span>
-                <h2 class="text-3xl md:text-4xl font-black mb-4">¿Qué problemas puede tener tu carburador?</h2>
-                <p class="text-gray-700 text-base sm:text-lg">
-                    Un carburador con fallas puede afectar el rendimiento y el funcionamiento cotidiano de tu auto. Algunos síntomas frecuentes son:
+                <span class="badge-navy-lightbg mb-4">Diagnóstico y síntomas</span>
+                <h2 class="text-3xl md:text-4xl font-black mb-4 txt-dark">¿Tu auto presenta alguno de estos problemas?</h2>
+                <p class="text-base sm:text-lg txt-body-dark">
+                    Un carburador con fallas puede provocar distintos síntomas durante el uso cotidiano del vehículo. Algunos de los problemas más frecuentes son:
                 </p>
             </div>
 
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
-                <div class="bg-[#FFFFFF] p-4 border-2 border-slate-200 hover:border-[#041524] transition rounded-xl shadow-sm flex items-center gap-3">
-                    <span class="w-7 h-7 rounded-full bg-[#FFD400] text-[#041524] flex items-center justify-center shrink-0 font-black"><i data-lucide="check" class="w-4 h-4"></i></span>
-                    <span class="text-sm font-bold text-[#041524]">El motor tarda en arrancar.</span>
+                <div class="p-4 rounded-xl shadow-sm flex items-center gap-3" style="background-color: #FFFFFF !important; border: 2px solid #CBD5E1;">
+                    <span class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 font-black" style="background-color: #FFD400 !important; color: #041524 !important;"><i data-lucide="check" class="w-4 h-4"></i></span>
+                    <span class="text-sm font-bold" style="color: #041524 !important;">El motor tarda en arrancar.</span>
                 </div>
-                <div class="bg-[#FFFFFF] p-4 border-2 border-slate-200 hover:border-[#041524] transition rounded-xl shadow-sm flex items-center gap-3">
-                    <span class="w-7 h-7 rounded-full bg-[#FFD400] text-[#041524] flex items-center justify-center shrink-0 font-black"><i data-lucide="check" class="w-4 h-4"></i></span>
-                    <span class="text-sm font-bold text-[#041524]">El auto consume demasiada nafta.</span>
+                <div class="p-4 rounded-xl shadow-sm flex items-center gap-3" style="background-color: #FFFFFF !important; border: 2px solid #CBD5E1;">
+                    <span class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 font-black" style="background-color: #FFD400 !important; color: #041524 !important;"><i data-lucide="check" class="w-4 h-4"></i></span>
+                    <span class="text-sm font-bold" style="color: #041524 !important;">El auto consume demasiada nafta.</span>
                 </div>
-                <div class="bg-[#FFFFFF] p-4 border-2 border-slate-200 hover:border-[#041524] transition rounded-xl shadow-sm flex items-center gap-3">
-                    <span class="w-7 h-7 rounded-full bg-[#FFD400] text-[#041524] flex items-center justify-center shrink-0 font-black"><i data-lucide="check" class="w-4 h-4"></i></span>
-                    <span class="text-sm font-bold text-[#041524]">El motor regula mal o se apaga.</span>
+                <div class="p-4 rounded-xl shadow-sm flex items-center gap-3" style="background-color: #FFFFFF !important; border: 2px solid #CBD5E1;">
+                    <span class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 font-black" style="background-color: #FFD400 !important; color: #041524 !important;"><i data-lucide="check" class="w-4 h-4"></i></span>
+                    <span class="text-sm font-bold" style="color: #041524 !important;">El motor regula mal o se apaga.</span>
                 </div>
-                <div class="bg-[#FFFFFF] p-4 border-2 border-slate-200 hover:border-[#041524] transition rounded-xl shadow-sm flex items-center gap-3">
-                    <span class="w-7 h-7 rounded-full bg-[#FFD400] text-[#041524] flex items-center justify-center shrink-0 font-black"><i data-lucide="check" class="w-4 h-4"></i></span>
-                    <span class="text-sm font-bold text-[#041524]">El vehículo tironea al acelerar.</span>
+                <div class="p-4 rounded-xl shadow-sm flex items-center gap-3" style="background-color: #FFFFFF !important; border: 2px solid #CBD5E1;">
+                    <span class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 font-black" style="background-color: #FFD400 !important; color: #041524 !important;"><i data-lucide="check" class="w-4 h-4"></i></span>
+                    <span class="text-sm font-bold" style="color: #041524 !important;">El vehículo tironea al acelerar.</span>
                 </div>
-                <div class="bg-[#FFFFFF] p-4 border-2 border-slate-200 hover:border-[#041524] transition rounded-xl shadow-sm flex items-center gap-3">
-                    <span class="w-7 h-7 rounded-full bg-[#FFD400] text-[#041524] flex items-center justify-center shrink-0 font-black"><i data-lucide="check" class="w-4 h-4"></i></span>
-                    <span class="text-sm font-bold text-[#041524]">Hay pérdida de potencia.</span>
+                <div class="p-4 rounded-xl shadow-sm flex items-center gap-3" style="background-color: #FFFFFF !important; border: 2px solid #CBD5E1;">
+                    <span class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 font-black" style="background-color: #FFD400 !important; color: #041524 !important;"><i data-lucide="check" class="w-4 h-4"></i></span>
+                    <span class="text-sm font-bold" style="color: #041524 !important;">Sentís que perdió potencia.</span>
                 </div>
-                <div class="bg-[#FFFFFF] p-4 border-2 border-slate-200 hover:border-[#041524] transition rounded-xl shadow-sm flex items-center gap-3">
-                    <span class="w-7 h-7 rounded-full bg-[#FFD400] text-[#041524] flex items-center justify-center shrink-0 font-black"><i data-lucide="check" class="w-4 h-4"></i></span>
-                    <span class="text-sm font-bold text-[#041524]">Se percibe olor a combustible.</span>
+                <div class="p-4 rounded-xl shadow-sm flex items-center gap-3" style="background-color: #FFFFFF !important; border: 2px solid #CBD5E1;">
+                    <span class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 font-black" style="background-color: #FFD400 !important; color: #041524 !important;"><i data-lucide="check" class="w-4 h-4"></i></span>
+                    <span class="text-sm font-bold" style="color: #041524 !important;">El motor se ahoga o se encharca.</span>
                 </div>
-                <div class="bg-[#FFFFFF] p-4 border-2 border-slate-200 hover:border-[#041524] transition rounded-xl shadow-sm flex items-center gap-3">
-                    <span class="w-7 h-7 rounded-full bg-[#FFD400] text-[#041524] flex items-center justify-center shrink-0 font-black"><i data-lucide="check" class="w-4 h-4"></i></span>
-                    <span class="text-sm font-bold text-[#041524]">El motor se ahoga o se encharca.</span>
+                <div class="p-4 rounded-xl shadow-sm flex items-center gap-3" style="background-color: #FFFFFF !important; border: 2px solid #CBD5E1;">
+                    <span class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 font-black" style="background-color: #FFD400 !important; color: #041524 !important;"><i data-lucide="check" class="w-4 h-4"></i></span>
+                    <span class="text-sm font-bold" style="color: #041524 !important;">El ralentí es inestable.</span>
                 </div>
-                <div class="bg-[#FFFFFF] p-4 border-2 border-slate-200 hover:border-[#041524] transition rounded-xl shadow-sm flex items-center gap-3">
-                    <span class="w-7 h-7 rounded-full bg-[#FFD400] text-[#041524] flex items-center justify-center shrink-0 font-black"><i data-lucide="check" class="w-4 h-4"></i></span>
-                    <span class="text-sm font-bold text-[#041524]">El ralentí es inestable.</span>
+                <div class="p-4 rounded-xl shadow-sm flex items-center gap-3" style="background-color: #FFFFFF !important; border: 2px solid #CBD5E1;">
+                    <span class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 font-black" style="background-color: #FFD400 !important; color: #041524 !important;"><i data-lucide="check" class="w-4 h-4"></i></span>
+                    <span class="text-sm font-bold" style="color: #041524 !important;">Percibís olor a combustible.</span>
                 </div>
-                <div class="bg-[#FFFFFF] p-4 border-2 border-slate-200 hover:border-[#041524] transition rounded-xl shadow-sm flex items-center gap-3">
-                    <span class="w-7 h-7 rounded-full bg-[#FFD400] text-[#041524] flex items-center justify-center shrink-0 font-black"><i data-lucide="check" class="w-4 h-4"></i></span>
-                    <span class="text-sm font-bold text-[#041524]">El carburador presenta pérdidas de combustible.</span>
+                <div class="p-4 rounded-xl shadow-sm flex items-center gap-3" style="background-color: #FFFFFF !important; border: 2px solid #CBD5E1;">
+                    <span class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 font-black" style="background-color: #FFD400 !important; color: #041524 !important;"><i data-lucide="check" class="w-4 h-4"></i></span>
+                    <span class="text-sm font-bold" style="color: #041524 !important;">El carburador presenta pérdidas.</span>
                 </div>
-                <div class="bg-[#FFFFFF] p-4 border-2 border-slate-200 hover:border-[#041524] transition rounded-xl shadow-sm flex items-center gap-3 sm:col-span-2 lg:col-span-3 justify-center">
-                    <span class="w-7 h-7 rounded-full bg-[#FFD400] text-[#041524] flex items-center justify-center shrink-0 font-black"><i data-lucide="check" class="w-4 h-4"></i></span>
-                    <span class="text-sm font-bold text-[#041524]">El auto no responde como antes.</span>
+                <div class="p-4 rounded-xl shadow-sm flex items-center gap-3 sm:col-span-2 lg:col-span-3 justify-center" style="background-color: #FFFFFF !important; border: 2px solid #CBD5E1;">
+                    <span class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 font-black" style="background-color: #FFD400 !important; color: #041524 !important;"><i data-lucide="check" class="w-4 h-4"></i></span>
+                    <span class="text-sm font-bold" style="color: #041524 !important;">El auto ya no funciona como antes.</span>
                 </div>
             </div>
 
-            <p class="text-center text-[#041524] font-bold">
-                Si reconocés alguno de estos problemas, una revisión especializada puede ayudarte a identificar su origen.
-            </p>
+            <div class="callout-dark-box max-w-3xl mx-auto text-center">
+                <p class="callout-sub text-base sm:text-lg mb-2" style="color: #FFFFFF !important;">
+                    Si tu vehículo presenta alguno de estos síntomas, una revisión especializada puede ayudar a identificar el origen del problema.
+                </p>
+                <p class="callout-title text-base sm:text-lg mb-5" style="color: #FFD400 !important;">
+                    No dejes que una falla de carburación siga afectando el funcionamiento de tu auto. Consultanos por una revisión.
+                </p>
+                <a href="https://wa.me/5493815524986?text=Hola%20Tucumán%20Carburadores,%20mi%20auto%20presenta%20fallas%20de%20carburación%20y%20quiero%20consultar%20por%20una%20revisión." target="_blank" rel="noopener noreferrer" class="btn-base btn-whatsapp text-sm">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i> CONSULTAR POR UNA REVISIÓN
+                </a>
+            </div>
         </div>
     </section>
 
-    <!-- 5. ESPECIALISTAS EN CARBURADORES DE AUTOS CLÁSICOS -->
-    <section class="section-padding section-dark" id="modelos">
+    <!-- 5. TRABAJAMOS CON DIFERENTES MODELOS DE AUTOS (CON FOTO 3 DE GOOGLE DRIVE) -->
+    <section class="section-padding bg-dark-block" id="modelos">
         <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-3xl mx-auto mb-14">
-                <span class="badge badge-yellow mb-4">Patrimonio automotor</span>
-                <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Especialistas en carburadores de <span class="text-yellow-gradient">autos clásicos</span></h2>
-                <p class="text-gray-200 text-base">
-                    En Tucumán Carburadores trabajamos especialmente con vehículos tradicionales que todavía circulan en nuestras calles y rutas. Entre los modelos que atendemos se encuentran:
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="badge-yellow-darkbg mb-4">Marcas y modelos</span>
+                <h2 class="text-3xl md:text-4xl font-black mb-4 txt-white">Trabajamos con diferentes <span class="text-yellow-gradient">modelos de autos</span></h2>
+                <p class="text-base txt-muted">
+                    En Tucumán Carburadores atendemos modelos tradicionales y vehículos que utilizan sistema de carburación. Entre los modelos que trabajamos se encuentran:
                 </p>
             </div>
 
-            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
-                <div class="bg-[#08253E] p-6 border-2 border-[#194569] rounded-2xl shadow-lg">
-                    <div class="flex items-center gap-3 mb-3 pb-2 border-b-2 border-[#FFD400]">
-                        <i data-lucide="car" class="text-[#FFD400] w-6 h-6"></i>
-                        <h3 class="text-xl font-black text-white">Renault</h3>
-                    </div>
-                    <p class="text-gray-200 text-sm leading-relaxed font-medium">
-                        Renault 9, Renault 12, Renault 18, Renault Fuego y Renault 21.
-                    </p>
+            <div class="grid lg:grid-cols-12 gap-8 items-center mb-10">
+                <!-- FOTO 3 DE MODELOS -->
+                <div class="lg:col-span-5">
+                    <img 
+                        src="https://lh3.googleusercontent.com/d/1A7RcJDy6ryOHMYDv0FD7wT9-yan5EBWv" 
+                        onerror="this.src='https://drive.google.com/thumbnail?id=1A7RcJDy6ryOHMYDv0FD7wT9-yan5EBWv&sz=w1200'"
+                        class="photo-frame aspect-square object-cover" 
+                        alt="Especialistas en carburadores Renault, Ford, Volkswagen y Dodge">
                 </div>
 
-                <div class="bg-[#08253E] p-6 border-2 border-[#194569] rounded-2xl shadow-lg">
-                    <div class="flex items-center gap-3 mb-3 pb-2 border-b-2 border-[#FFD400]">
-                        <i data-lucide="car" class="text-[#FFD400] w-6 h-6"></i>
-                        <h3 class="text-xl font-black text-white">Ford</h3>
+                <!-- TARJETAS DE MARCAS -->
+                <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+                    <div class="p-6 rounded-2xl shadow-lg" style="background-color: #08243D !important; border: 2px solid #1A466D;">
+                        <div class="flex items-center gap-3 mb-3 pb-2" style="border-bottom: 2px solid #FFD400;">
+                            <i data-lucide="car" class="w-6 h-6" style="color: #FFD400 !important;"></i>
+                            <h3 class="text-xl font-black txt-white">Renault</h3>
+                        </div>
+                        <p class="text-sm leading-relaxed font-medium txt-muted">
+                            Renault 9, Renault 12, Renault 18, Renault Fuego y Renault 21.
+                        </p>
                     </div>
-                    <p class="text-gray-200 text-sm leading-relaxed font-medium">
-                        Ford Falcon, Ford Taunus y Ford F-100.
-                    </p>
-                </div>
 
-                <div class="bg-[#08253E] p-6 border-2 border-[#194569] rounded-2xl shadow-lg">
-                    <div class="flex items-center gap-3 mb-3 pb-2 border-b-2 border-[#FFD400]">
-                        <i data-lucide="car" class="text-[#FFD400] w-6 h-6"></i>
-                        <h3 class="text-xl font-black text-white">Volkswagen</h3>
+                    <div class="p-6 rounded-2xl shadow-lg" style="background-color: #08243D !important; border: 2px solid #1A466D;">
+                        <div class="flex items-center gap-3 mb-3 pb-2" style="border-bottom: 2px solid #FFD400;">
+                            <i data-lucide="car" class="w-6 h-6" style="color: #FFD400 !important;"></i>
+                            <h3 class="text-xl font-black txt-white">Ford</h3>
+                        </div>
+                        <p class="text-sm leading-relaxed font-medium txt-muted">
+                            Ford Falcon, Ford Taunus y Ford F-100.
+                        </p>
                     </div>
-                    <p class="text-gray-200 text-sm leading-relaxed font-medium">
-                        Volkswagen Senda, Gacel y Gol.
-                    </p>
-                </div>
 
-                <div class="bg-[#08253E] p-6 border-2 border-[#194569] rounded-2xl shadow-lg">
-                    <div class="flex items-center gap-3 mb-3 pb-2 border-b-2 border-[#FFD400]">
-                        <i data-lucide="car" class="text-[#FFD400] w-6 h-6"></i>
-                        <h3 class="text-xl font-black text-white">Dodge</h3>
+                    <div class="p-6 rounded-2xl shadow-lg" style="background-color: #08243D !important; border: 2px solid #1A466D;">
+                        <div class="flex items-center gap-3 mb-3 pb-2" style="border-bottom: 2px solid #FFD400;">
+                            <i data-lucide="car" class="w-6 h-6" style="color: #FFD400 !important;"></i>
+                            <h3 class="text-xl font-black txt-white">Volkswagen</h3>
+                        </div>
+                        <p class="text-sm leading-relaxed font-medium txt-muted">
+                            Volkswagen Senda, Gacel y Gol.
+                        </p>
                     </div>
-                    <p class="text-gray-200 text-sm leading-relaxed font-medium">
-                        Dodge 1500.
-                    </p>
+
+                    <div class="p-6 rounded-2xl shadow-lg" style="background-color: #08243D !important; border: 2px solid #1A466D;">
+                        <div class="flex items-center gap-3 mb-3 pb-2" style="border-bottom: 2px solid #FFD400;">
+                            <i data-lucide="car" class="w-6 h-6" style="color: #FFD400 !important;"></i>
+                            <h3 class="text-xl font-black txt-white">Dodge</h3>
+                        </div>
+                        <p class="text-sm leading-relaxed font-medium txt-muted">
+                            Dodge 1500.
+                        </p>
+                    </div>
                 </div>
             </div>
 
-            <p class="text-center text-gray-200 text-sm sm:text-base">
-                También podés consultarnos por otros modelos de autos con carburador.
+            <p class="text-center text-base font-bold" style="color: #FFD400 !important;">
+                ¿Tenés otro modelo? Consultanos para confirmar si podemos trabajar sobre su carburador.
             </p>
         </div>
     </section>
 
     <!-- 6. REPARACIÓN DE CARBURADORES EN TUCUMÁN Y EL NOA -->
-    <section class="section-padding section-light" id="cobertura-noa">
+    <section class="section-padding bg-light-block" id="cobertura-noa">
         <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-10 items-center">
             <div>
-                <span class="badge badge-yellow mb-4" style="background: #041524; color: #FFD400 !important; border-color: #041524;">
-                    <i data-lucide="map-pin" class="w-4 h-4"></i> Alcance regional
+                <span class="badge-navy-lightbg mb-4">
+                    <i data-lucide="map-pin" class="w-4 h-4"></i> Cobertura regional
                 </span>
-                <h2 class="text-3xl md:text-4xl font-black mb-5">Reparación de carburadores en Tucumán y el NOA</h2>
-                <p class="text-base leading-relaxed mb-4">
-                    Tucumán Carburadores busca convertirse en un referente regional para quienes necesitan un servicio especializado en carburación.
+                <h2 class="text-3xl md:text-4xl font-black mb-5 txt-dark">Reparación de carburadores en Tucumán y el NOA</h2>
+                <p class="text-base leading-relaxed mb-4 txt-body-dark">
+                    Tucumán Carburadores ofrece un servicio especializado desde Tucumán, con atención a consultas de toda la región del NOA.
                 </p>
-                <p class="text-base font-bold text-[#041524] mb-4">
-                    📍 Dirección: Santa Fé 1471 - San Miguel de Tucumán
+                <p class="text-base font-extrabold mb-4" style="color: #041524 !important;">
+                    📍 Taller: Santa Fé 1471 - San Miguel de Tucumán
                 </p>
-                <p class="text-base leading-relaxed mb-4">
-                    Recibimos consultas de clientes y talleres mecánicos de:
+                <p class="text-base leading-relaxed mb-4 txt-body-dark">
+                    Trabajamos para ser una alternativa de referencia para propietarios de vehículos y talleres mecánicos de:
                 </p>
-                <ul class="grid grid-cols-2 gap-3 mb-6 font-extrabold text-[#041524]">
-                    <li class="flex items-center gap-2 bg-white px-3 py-2 rounded-lg border border-slate-200"><i data-lucide="check-circle-2" class="text-[#041524] w-5 h-5 shrink-0"></i> Tucumán</li>
-                    <li class="flex items-center gap-2 bg-white px-3 py-2 rounded-lg border border-slate-200"><i data-lucide="check-circle-2" class="text-[#041524] w-5 h-5 shrink-0"></i> Catamarca</li>
-                    <li class="flex items-center gap-2 bg-white px-3 py-2 rounded-lg border border-slate-200"><i data-lucide="check-circle-2" class="text-[#041524] w-5 h-5 shrink-0"></i> Santiago del Estero</li>
-                    <li class="flex items-center gap-2 bg-white px-3 py-2 rounded-lg border border-slate-200"><i data-lucide="check-circle-2" class="text-[#041524] w-5 h-5 shrink-0"></i> Salta</li>
-                    <li class="flex items-center gap-2 bg-white px-3 py-2 rounded-lg border border-slate-200 col-span-2"><i data-lucide="check-circle-2" class="text-[#041524] w-5 h-5 shrink-0"></i> Jujuy</li>
+                <ul class="grid grid-cols-2 gap-3 mb-6 font-extrabold">
+                    <li class="flex items-center gap-2 px-3 py-2.5 rounded-lg" style="background-color: #FFFFFF !important; border: 1.5px solid #CBD5E1; color: #041524 !important;"><i data-lucide="check-circle-2" class="w-5 h-5 shrink-0" style="color: #041524 !important;"></i> Tucumán</li>
+                    <li class="flex items-center gap-2 px-3 py-2.5 rounded-lg" style="background-color: #FFFFFF !important; border: 1.5px solid #CBD5E1; color: #041524 !important;"><i data-lucide="check-circle-2" class="w-5 h-5 shrink-0" style="color: #041524 !important;"></i> Catamarca</li>
+                    <li class="flex items-center gap-2 px-3 py-2.5 rounded-lg" style="background-color: #FFFFFF !important; border: 1.5px solid #CBD5E1; color: #041524 !important;"><i data-lucide="check-circle-2" class="w-5 h-5 shrink-0" style="color: #041524 !important;"></i> Santiago del Estero</li>
+                    <li class="flex items-center gap-2 px-3 py-2.5 rounded-lg" style="background-color: #FFFFFF !important; border: 1.5px solid #CBD5E1; color: #041524 !important;"><i data-lucide="check-circle-2" class="w-5 h-5 shrink-0" style="color: #041524 !important;"></i> Salta</li>
+                    <li class="flex items-center gap-2 px-3 py-2.5 rounded-lg col-span-2" style="background-color: #FFFFFF !important; border: 1.5px solid #CBD5E1; color: #041524 !important;"><i data-lucide="check-circle-2" class="w-5 h-5 shrink-0" style="color: #041524 !important;"></i> Jujuy</li>
                 </ul>
-                <p class="text-sm sm:text-base leading-relaxed mb-4">
-                    Si estás en otra localidad del NOA y necesitás reparar el carburador de tu auto, contactanos para consultar por tu modelo y coordinar la atención.
+                <p class="text-sm sm:text-base leading-relaxed mb-4 txt-body-dark">
+                    Si estás en otra provincia o localidad y necesitás reparar un carburador, contactanos para consultar por tu modelo y coordinar la atención.
                 </p>
-                <p class="text-sm sm:text-base leading-relaxed">
-                    La especialización permite ofrecer una alternativa para propietarios y mecánicos que buscan un trabajo dedicado, especialmente en vehículos clásicos y antiguos.
+                <p class="text-sm sm:text-base leading-relaxed txt-body-dark">
+                    La especialización en carburación permite brindar una solución para quienes buscan un taller con experiencia en este tipo de reparación.
                 </p>
             </div>
 
@@ -626,93 +758,93 @@
     </section>
 
     <!-- 7. ¿POR QUÉ ELEGIR TUCUMÁN CARBURADORES? -->
-    <section class="section-padding section-dark" id="por-que-elegirnos">
+    <section class="section-padding bg-dark-block" id="por-que-elegirnos">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center max-w-3xl mx-auto mb-14">
-                <span class="badge badge-yellow mb-4">Confianza y respaldo</span>
-                <h2 class="text-3xl md:text-4xl font-black text-white mb-4">¿Por qué elegir <span class="text-yellow-gradient">Tucumán Carburadores</span>?</h2>
+                <span class="badge-yellow-darkbg mb-4">Confianza y respaldo</span>
+                <h2 class="text-3xl md:text-4xl font-black mb-4 txt-white">¿Por qué elegir <span class="text-yellow-gradient">Tucumán Carburadores</span>?</h2>
             </div>
 
             <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
-                <div class="bg-[#08253E] p-6 border-2 border-[#194569] rounded-2xl shadow-lg">
-                    <div class="w-11 h-11 rounded-xl bg-[#FFD400] text-[#041524] flex items-center justify-center mb-4">
+                <div class="p-6 rounded-2xl shadow-lg" style="background-color: #08243D !important; border: 2px solid #1A466D;">
+                    <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-4" style="background-color: #FFD400 !important; color: #041524 !important;">
                         <i data-lucide="award" class="w-5 h-5"></i>
                     </div>
-                    <h3 class="text-base font-extrabold text-white mb-2">Especialización</h3>
-                    <p class="text-gray-200 text-xs sm:text-sm leading-relaxed">Nos dedicamos a la reparación de carburadores de autos.</p>
+                    <h3 class="text-base font-extrabold mb-2 txt-white">Especialización</h3>
+                    <p class="text-xs sm:text-sm leading-relaxed txt-muted">Nos dedicamos a la reparación de carburadores de autos.</p>
                 </div>
 
-                <div class="bg-[#08253E] p-6 border-2 border-[#194569] rounded-2xl shadow-lg">
-                    <div class="w-11 h-11 rounded-xl bg-[#FFD400] text-[#041524] flex items-center justify-center mb-4">
+                <div class="p-6 rounded-2xl shadow-lg" style="background-color: #08243D !important; border: 2px solid #1A466D;">
+                    <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-4" style="background-color: #FFD400 !important; color: #041524 !important;">
                         <i data-lucide="clock" class="w-5 h-5"></i>
                     </div>
-                    <h3 class="text-base font-extrabold text-white mb-2">Experiencia y trayectoria</h3>
-                    <p class="text-gray-200 text-xs sm:text-sm leading-relaxed">Conocimiento de sistemas de carburación de distintas épocas.</p>
+                    <h3 class="text-base font-extrabold mb-2 txt-white">Experiencia y trayectoria</h3>
+                    <p class="text-xs sm:text-sm leading-relaxed txt-muted">Contamos con conocimientos y experiencia en sistemas de carburación de distintos modelos.</p>
                 </div>
 
-                <div class="bg-[#08253E] p-6 border-2 border-[#194569] rounded-2xl shadow-lg">
-                    <div class="w-11 h-11 rounded-xl bg-[#FFD400] text-[#041524] flex items-center justify-center mb-4">
+                <div class="p-6 rounded-2xl shadow-lg" style="background-color: #08243D !important; border: 2px solid #1A466D;">
+                    <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-4" style="background-color: #FFD400 !important; color: #041524 !important;">
                         <i data-lucide="shield-check" class="w-5 h-5"></i>
                     </div>
-                    <h3 class="text-base font-extrabold text-white mb-2">Calidad de trabajo</h3>
-                    <p class="text-gray-200 text-xs sm:text-sm leading-relaxed">Atención al detalle en cada reparación.</p>
+                    <h3 class="text-base font-extrabold mb-2 txt-white">Calidad de trabajo</h3>
+                    <p class="text-xs sm:text-sm leading-relaxed txt-muted">Cada reparación requiere atención, precisión y dedicación.</p>
                 </div>
 
-                <div class="bg-[#08253E] p-6 border-2 border-[#194569] rounded-2xl shadow-lg">
-                    <div class="w-11 h-11 rounded-xl bg-[#FFD400] text-[#041524] flex items-center justify-center mb-4">
-                        <i data-lucide="heart" class="w-5 h-5"></i>
+                <div class="p-6 rounded-2xl shadow-lg" style="background-color: #08243D !important; border: 2px solid #1A466D;">
+                    <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-4" style="background-color: #FFD400 !important; color: #041524 !important;">
+                        <i data-lucide="wrench" class="w-5 h-5"></i>
                     </div>
-                    <h3 class="text-base font-extrabold text-white mb-2">Atención a vehículos clásicos</h3>
-                    <p class="text-gray-200 text-xs sm:text-sm leading-relaxed">Conocemos la importancia de conservar y mantener estos modelos.</p>
+                    <h3 class="text-base font-extrabold mb-2 txt-white">Un oficio que sigue vigente</h3>
+                    <p class="text-xs sm:text-sm leading-relaxed txt-muted">Mantenemos una especialidad que cada vez menos talleres realizan.</p>
                 </div>
 
-                <div class="bg-[#08253E] p-6 border-2 border-[#194569] rounded-2xl shadow-lg sm:col-span-2 lg:col-span-1">
-                    <div class="w-11 h-11 rounded-xl bg-[#FFD400] text-[#041524] flex items-center justify-center mb-4">
-                        <i data-lucide="sparkles" class="w-5 h-5"></i>
+                <div class="p-6 rounded-2xl shadow-lg sm:col-span-2 lg:col-span-1" style="background-color: #08243D !important; border: 2px solid #1A466D;">
+                    <div class="w-11 h-11 rounded-xl flex items-center justify-center mb-4" style="background-color: #FFD400 !important; color: #041524 !important;">
+                        <i data-lucide="message-square" class="w-5 h-5"></i>
                     </div>
-                    <h3 class="text-base font-extrabold text-white mb-2">Un servicio difícil de encontrar</h3>
-                    <p class="text-gray-200 text-xs sm:text-sm leading-relaxed">Seguimos trabajando en un oficio que cada vez menos talleres ofrecen.</p>
+                    <h3 class="text-base font-extrabold mb-2 txt-white">Atención personalizada</h3>
+                    <p class="text-xs sm:text-sm leading-relaxed txt-muted">Podés consultarnos por los síntomas de tu vehículo y por la reparación que necesitás.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 8. CTA FINAL: TU CLÁSICO MERECE SEGUIR EN MARCHA -->
-    <section class="section-padding text-center relative section-light" id="contacto">
+    <!-- 8. CTA FINAL: TU AUTO MERECE VOLVER A FUNCIONAR COMO CORRESPONDE -->
+    <section class="section-padding text-center relative bg-light-block" id="contacto">
         <div class="max-w-4xl mx-auto px-6 relative z-10">
-            <span class="badge badge-yellow mb-6" style="background: #041524; color: #FFD400 !important; border-color: #041524;">
-                <i data-lucide="flame" class="w-4 h-4"></i> Pasión por los clásicos
+            <span class="badge-navy-lightbg mb-6">
+                <i data-lucide="check-circle" class="w-4 h-4"></i> Consultanos hoy
             </span>
-            <h2 class="text-3xl md:text-5xl font-black mb-6">Tu clásico merece seguir en marcha</h2>
-            <p class="text-base sm:text-lg leading-relaxed mb-4 max-w-2xl mx-auto">
-                Sabemos que un auto clásico no es solamente un medio de transporte. Para muchos, es una historia familiar, una pasión o un vehículo que merece ser conservado.
+            <h2 class="text-3xl md:text-5xl font-black mb-6 txt-dark">Tu auto merece volver a funcionar como corresponde</h2>
+            <p class="text-base sm:text-lg leading-relaxed mb-4 max-w-2xl mx-auto txt-body-dark">
+                Si tu auto regula mal, consume demasiado, pierde potencia o presenta dificultades para arrancar, el carburador puede necesitar una revisión.
             </p>
-            <p class="text-base sm:text-lg leading-relaxed mb-4 max-w-2xl mx-auto">
-                En Tucumán Carburadores trabajamos para que esos autos sigan funcionando y puedan continuar recorriendo nuestras calles y rutas.
+            <p class="text-base sm:text-lg leading-relaxed mb-4 max-w-2xl mx-auto txt-body-dark">
+                En Tucumán Carburadores trabajamos con experiencia y dedicación para reparar, limpiar, ajustar y poner a punto carburadores de autos.
             </p>
-            <p class="text-base sm:text-lg font-bold leading-relaxed mb-8 max-w-2xl mx-auto">
-                Si necesitás reparar, limpiar, ajustar o restaurar el carburador de tu vehículo, estamos para ayudarte.
+            <p class="text-base sm:text-lg font-extrabold leading-relaxed mb-8 max-w-2xl mx-auto txt-dark">
+                Contactanos y consultanos por tu modelo.
             </p>
 
-            <div class="bg-[#041524] p-8 rounded-3xl border-2 border-[#FFD400] shadow-2xl max-w-xl mx-auto mb-8">
-                <h3 class="text-2xl font-black text-white mb-2">Tucumán Carburadores</h3>
-                <p class="text-sm sm:text-base font-medium text-gray-200 mb-6">
-                    Especialistas en reparación de carburadores de autos clásicos y antiguos.
+            <div class="p-8 rounded-3xl shadow-2xl max-w-xl mx-auto mb-8" style="background-color: #041524 !important; border: 3px solid #FFD400 !important;">
+                <h3 class="text-2xl font-black mb-2" style="color: #FFFFFF !important;">TUCUMÁN CARBURADORES</h3>
+                <p class="text-sm sm:text-base font-medium mb-6" style="color: #E2E8F0 !important;">
+                    Especialistas en reparación de carburadores de autos.
                 </p>
-                <a href="https://wa.me/5493815524986?text=Hola%20Tucumán%20Carburadores,%20quiero%20consultar%20por%20mi%20auto." target="_blank" rel="noopener noreferrer" class="btn-base btn-whatsapp text-sm sm:text-base py-4 px-7 shadow-lg w-full">
-                    <i data-lucide="message-circle" class="w-5 h-5"></i> 📲 Consultas por WhatsApp: 3815 52-4986
+                <a href="https://wa.me/5493815524986?text=Hola%20Tucumán%20Carburadores,%20quiero%20consultar%20por%20el%20carburador%20de%20mi%20auto." target="_blank" rel="noopener noreferrer" class="btn-base btn-whatsapp text-sm sm:text-base py-4 px-7 shadow-lg w-full">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i> 📲 WhatsApp: 3815 52-4986
                 </a>
             </div>
             
-            <div class="flex flex-wrap justify-center gap-6 text-sm font-bold bg-[#FFFFFF] py-4 px-6 rounded-full border border-slate-200 shadow-sm w-fit mx-auto">
-                <div class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-[#041524]"></i> Santa Fé 1471 - San Miguel de Tucumán</div>
-                <div class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-[#041524]"></i> 3815 52-4986</div>
+            <div class="flex flex-wrap justify-center gap-6 text-sm font-extrabold py-4 px-6 rounded-full shadow-sm w-fit mx-auto" style="background-color: #FFFFFF !important; border: 1.5px solid #CBD5E1; color: #041524 !important;">
+                <div class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4"></i> Santa Fé 1471 - San Miguel de Tucumán</div>
+                <div class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4"></i> 3815 52-4986</div>
             </div>
         </div>
     </section>
 
-    <footer class="py-8 bg-[#020c14] border-t border-[#194569] text-center">
-        <p class="text-gray-400 text-sm font-medium tracking-wide" style="margin: 0 !important;">© 2026 Tucumán Carburadores · Santa Fé 1471 - San Miguel de Tucumán. Todos los derechos reservados.</p>
+    <footer class="py-8 text-center" style="background-color: #020c14 !important; border-top: 2px solid #1A466D;">
+        <p class="text-sm font-medium tracking-wide" style="color: #CBD5E1 !important; margin: 0 !important;">© 2026 Tucumán Carburadores · Santa Fé 1471 - San Miguel de Tucumán. Todos los derechos reservados.</p>
     </footer>
 
 </div> 
