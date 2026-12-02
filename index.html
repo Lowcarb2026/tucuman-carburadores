@@ -289,7 +289,7 @@
             stroke-width: 2.5;
         }
 
-        /* CONTENEDOR DE MAPA E IMÁGENES */
+        /* CONTENEDOR DE MAPA E IMÁGENES SIN RECORTES */
         .tc-landing-wrapper .map-container {
             width: 100%;
             height: 360px;
@@ -302,13 +302,38 @@
             .tc-landing-wrapper .map-container { height: 420px; }
         }
 
-        .tc-landing-wrapper .photo-frame {
+        .tc-landing-wrapper .square-photo-box {
             width: 100%;
+            aspect-ratio: 1 / 1;
             border-radius: 1.25rem;
             border: 2px solid #1A466D;
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+            background-color: #041524 !important;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .tc-landing-wrapper .square-photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain !important;
+            display: block;
+        }
+
+        .tc-landing-wrapper .banner-photo-box {
+            width: 100%;
+            border-radius: 1.25rem;
+            border: 2px solid #FFD400;
             box-shadow: 0 18px 45px rgba(0, 0, 0, 0.5);
-            object-fit: cover;
-            background-color: #08243D;
+            background-color: #041524 !important;
+            overflow: hidden;
+        }
+        .tc-landing-wrapper .banner-photo-box img {
+            width: 100%;
+            height: auto;
+            object-fit: contain !important;
+            display: block;
         }
     </style>
 
@@ -422,7 +447,7 @@
         </div>
     </nav>
 
-    <!-- 1. HERO (CON FOTO 1 DE GOOGLE DRIVE) -->
+    <!-- 1. HERO (CON FOTO 1 COMPLETA SIN RECORTES) -->
     <section class="hero bg-dark-block" id="inicio">
         <div class="max-w-7xl mx-auto px-6 w-full grid lg:grid-cols-2 gap-12 lg:gap-14 items-center">
             <div>
@@ -461,20 +486,21 @@
 
             <!-- FOTO 1 -->
             <div class="relative mt-4 lg:mt-0">
-                <img 
-                    src="https://lh3.googleusercontent.com/d/1KltlnPUniCmpFldP275ZP9pkb4NZB0bD" 
-                    onerror="this.src='https://drive.google.com/thumbnail?id=1KltlnPUniCmpFldP275ZP9pkb4NZB0bD&sz=w1200'"
-                    class="photo-frame aspect-[4/3] sm:aspect-square object-cover" 
-                    alt="Especialistas en reparación de carburadores de autos - Tucumán Carburadores">
-                <div class="absolute -bottom-4 -left-3 sm:-bottom-6 sm:-left-6 p-4 sm:p-5 -rotate-1 shadow-2xl text-center rounded-2xl" style="background-color: #FFD400 !important; border: 2px solid #041524 !important;">
-                    <p class="text-lg sm:text-xl font-black uppercase leading-none" style="color: #041524 !important; margin: 0 !important;">SANTA FÉ 1471</p>
-                    <p class="text-[11px] sm:text-xs uppercase font-extrabold tracking-wider mt-1" style="color: #041524 !important; margin: 0 !important;">SAN MIGUEL DE TUCUMÁN</p>
+                <div class="square-photo-box">
+                    <img 
+                        src="https://lh3.googleusercontent.com/d/1KltlnPUniCmpFldP275ZP9pkb4NZB0bD" 
+                        onerror="this.src='https://drive.google.com/thumbnail?id=1KltlnPUniCmpFldP275ZP9pkb4NZB0bD&sz=w1200'"
+                        alt="Especialistas en reparación de carburadores de autos - Tucumán Carburadores">
+                </div>
+                <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:-left-5 p-4 sm:px-5 sm:py-3 shadow-2xl text-center rounded-2xl w-full sm:w-auto" style="background-color: #FFD400 !important; border: 2px solid #041524 !important;">
+                    <p class="text-base sm:text-lg font-black uppercase leading-none" style="color: #041524 !important; margin: 0 !important;">SANTA FÉ 1471</p>
+                    <p class="text-[11px] uppercase font-extrabold tracking-wider mt-1" style="color: #041524 !important; margin: 0 !important;">SAN MIGUEL DE TUCUMÁN</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 2. UN SERVICIO ESPECIALIZADO (CON FOTO 2 DE GOOGLE DRIVE + CONTRASTE CORREGIDO) -->
+    <!-- 2. UN SERVICIO ESPECIALIZADO (CON FOTO 2 COMPLETA SIN RECORTES) -->
     <section class="section-padding bg-light-block">
         <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
             <div>
@@ -490,7 +516,6 @@
                     Nuestro objetivo es ayudarte a recuperar el correcto funcionamiento de tu vehículo, trabajando sobre uno de los componentes fundamentales del motor.
                 </p>
 
-                <!-- CUADRO DE ALTO CONTRASTE BLINDADO -->
                 <div class="callout-dark-box text-center">
                     <p class="callout-title text-lg sm:text-xl leading-snug" style="color: #FFD400 !important; margin: 0 !important;">
                         Porque cuando se trata de carburadores,
@@ -503,12 +528,12 @@
 
             <!-- FOTO 2 -->
             <div class="relative">
-                <img 
-                    src="https://lh3.googleusercontent.com/d/1G-scLuzPKFQCHO3qGiBsje8tUCwZbr1G" 
-                    onerror="this.src='https://drive.google.com/thumbnail?id=1G-scLuzPKFQCHO3qGiBsje8tUCwZbr1G&sz=w1200'"
-                    class="w-full rounded-2xl shadow-2xl object-cover aspect-[4/3] sm:aspect-square" 
-                    style="border: 3px solid #041524 !important; background-color: #08243D;"
-                    alt="Trabajo especializado en carburadores de autos en Tucumán">
+                <div class="square-photo-box" style="border: 3px solid #041524 !important;">
+                    <img 
+                        src="https://lh3.googleusercontent.com/d/1G-scLuzPKFQCHO3qGiBsje8tUCwZbr1G" 
+                        onerror="this.src='https://drive.google.com/thumbnail?id=1G-scLuzPKFQCHO3qGiBsje8tUCwZbr1G&sz=w1200'"
+                        alt="Trabajo especializado en carburadores de autos en Tucumán">
+                </div>
             </div>
         </div>
     </section>
@@ -555,12 +580,10 @@
             </div>
 
             <!-- BANNER HORIZONTAL PANORÁMICO (FOTO TIPO BANNER) -->
-            <div class="mb-12">
+            <div class="banner-photo-box mb-12">
                 <img 
                     src="https://lh3.googleusercontent.com/d/1jezWZaOUBbNUrhT7S0dfiqZp2lEQn21S" 
                     onerror="this.src='https://drive.google.com/thumbnail?id=1jezWZaOUBbNUrhT7S0dfiqZp2lEQn21S&sz=w1600'"
-                    class="w-full rounded-2xl shadow-2xl object-cover" 
-                    style="border: 2px solid #FFD400 !important;"
                     alt="Tucumán Carburadores - Reparación y Servicio, Puesta a Punto, Mejor Rendimiento">
             </div>
 
@@ -640,7 +663,7 @@
         </div>
     </section>
 
-    <!-- 5. TRABAJAMOS CON DIFERENTES MODELOS DE AUTOS (CON FOTO 3 DE GOOGLE DRIVE) -->
+    <!-- 5. TRABAJAMOS CON DIFERENTES MODELOS DE AUTOS (CON FOTO 3 COMPLETA SIN RECORTES) -->
     <section class="section-padding bg-dark-block" id="modelos">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center max-w-3xl mx-auto mb-12">
@@ -654,11 +677,12 @@
             <div class="grid lg:grid-cols-12 gap-8 items-center mb-10">
                 <!-- FOTO 3 DE MODELOS -->
                 <div class="lg:col-span-5">
-                    <img 
-                        src="https://lh3.googleusercontent.com/d/1A7RcJDy6ryOHMYDv0FD7wT9-yan5EBWv" 
-                        onerror="this.src='https://drive.google.com/thumbnail?id=1A7RcJDy6ryOHMYDv0FD7wT9-yan5EBWv&sz=w1200'"
-                        class="photo-frame aspect-square object-cover" 
-                        alt="Especialistas en carburadores Renault, Ford, Volkswagen y Dodge">
+                    <div class="square-photo-box">
+                        <img 
+                            src="https://lh3.googleusercontent.com/d/1A7RcJDy6ryOHMYDv0FD7wT9-yan5EBWv" 
+                            onerror="this.src='https://drive.google.com/thumbnail?id=1A7RcJDy6ryOHMYDv0FD7wT9-yan5EBWv&sz=w1200'"
+                            alt="Especialistas en carburadores Renault, Ford, Volkswagen y Dodge">
+                    </div>
                 </div>
 
                 <!-- TARJETAS DE MARCAS -->
